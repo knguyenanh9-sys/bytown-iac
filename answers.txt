@@ -1,0 +1,4 @@
+Q1: Terraform detected that 1 container was deleted so it check again with the state file and recreate the container. Changing infrastructure through code makes everything consistent and tracked by git
+Q2: State file can have data so it is kept out of git
+Q3: Terraform manage infrastructure like networks and vms while ansible configure the software
+Q4: Cloud provider secures the physical server, I secure the OS
